@@ -1,0 +1,24 @@
+section * {
+    transition: all 0.3s ease-in-out;
+}
+
+.animated-bg-hero {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow: hidden;
+    will-change: transform;
+    transition: background-position 0.3s ease-out;
+}
+
+.animated-bg-hero.slider-00 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/assets/images/hero/window-tinting-services.jpg");
+}
+
+.animated-bg-hero.slider-01 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("/assets/images/hero/Premium-Ceramic-Coating.jpg");
+}
+
+.animated-bg-hero.slider-02 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("/assets/images/hero/Paint-Protection-Film.jpg");
+}

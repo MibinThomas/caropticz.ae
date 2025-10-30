@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+*{
+    scrollbar-width: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container{
+  padding: 40px;
+  
+}
+
+.sidebar{
+  scrollbar-width: none;
+}
+
+table tbody tr:nth-child(even){
+  background-color: #f5f7fb;
+}
+/* table tbody tr:nth-child(odd):hover{
+  background-color: #f5f7fb;
+}
+table tbody tr:nth-child(even):hover{
+  background-color: rgb(152, 237, 250);
+} */
+
+button{
+  cursor: pointer;
+}
+
+
+
+
+@media only screen and (max-width: 640px) {
+  .container{
+    padding: 20px;
+  }
+}

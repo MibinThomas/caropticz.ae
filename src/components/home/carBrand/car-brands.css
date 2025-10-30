@@ -1,0 +1,38 @@
+.car-brands__single {
+  position: relative;
+  overflow: hidden;
+  /* background-color: #DEDCD9; */
+}
+
+.car-brands__img-box {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.car-brands__img {
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.car-brands__img.second-img {
+  position: absolute;
+  top: 0;
+  right: -20px; 
+  opacity: 0;
+  transform: translateX(20px); 
+}
+
+.car-brands__single:hover .second-img {
+  opacity: 1;
+  transform: translateX(0);
+
+}
+
+
+
+
+
+
+
+
+

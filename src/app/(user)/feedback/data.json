@@ -1,0 +1,62 @@
+[
+    {
+      "id": 1,
+      "question": "Which service did you avail at Caropticz?",
+      "type": "multi-select",
+      "note": "(Select all that apply.)",
+      "options": [
+        "Window Tinting",
+        "Paint Protection",
+        "Ceramic Coating",
+        "Detailing",
+        "Wrapping",
+        "Other (please specify)"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "How would you rate the overall service quality?",
+      "type": "single-select",
+      "options": [
+        "★★★★★ Excellent",
+        "★★★★☆ Good",
+        "★★★☆☆ Average",
+        "★★☆☆☆ Below Average",
+        "★☆☆☆☆ Poor"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Was the booking and delivery process smooth and timely?",
+      "type": "single-select",
+      "options": [
+        "Yes, very smooth",
+        "It was okay",
+        "No, there were issues (please specify)"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Were you satisfied with the professionalism of the staff?",
+      "type": "single-select",
+      "options": ["Yes", "Somewhat", "No"]
+    },
+    {
+      "id": 5,
+      "question": "Was the pricing transparent and fair?",
+      "type": "single-select",
+      "options": ["Yes", "Somewhat", "No"]
+    },
+    {
+      "id": 6,
+      "question": "Would you recommend Caropticz to friends or family?",
+      "type": "single-select",
+      "options": ["Definitely", "Maybe", "Not likely"]
+    },
+    {
+      "id": 7,
+      "question": "Any suggestions or comments?",
+      "type": "text"
+    }
+  ]
+  
